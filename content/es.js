@@ -184,7 +184,7 @@
         <div class="piece-acc-static">No al maltrato animal <span class="li-year">2021</span></div>
         <div class="piece-acc-static">Arabian Nights <span class="li-year">2021</span></div>
         </div>` },
-  { h: 198, s: '70%', l: '31%', title: 'Publicaciones', text: `
+  { h: 198, s: '70%', l: '31%', title: 'Publicaciones · Tienda online', text: `
         <h3>Partituras interactivas · Libros</h3>
         <p>Ediciones profesionales bilingües -Español/Inglés- con material de apoyo audiovisual incluido.</p>
         <div class="publication-carousel" data-carousel>
@@ -205,6 +205,7 @@
 
         <h3>Partituras interactivas · Piezas</h3>
         <ul class="publication-pieces-list">
+          <li><span><strong>Hijo de la luna</strong> - Mecano</span><a class="publication-piece-buy-link" href="https://ko-fi.com/s/07b744136e" target="_blank" rel="noopener">Comprar</a></li>
           <li><span><strong>Indefensos</strong> - Ramiro Schiavoni</span><a class="publication-piece-buy-link" href="https://ko-fi.com/s/bd7a25b31d" target="_blank" rel="noopener">Comprar</a></li>
           <li><span><strong>No al maltrato animal</strong> - Ramiro Schiavoni</span><a class="publication-piece-buy-link" href="https://ko-fi.com/s/c716fa564e" target="_blank" rel="noopener">Comprar</a></li>
           <li><span><strong>Van Gogh</strong> - Virginio Aiello</span><a class="publication-piece-buy-link" href="https://ko-fi.com/s/9fb4888977" target="_blank" rel="noopener">Comprar</a></li>

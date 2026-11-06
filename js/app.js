@@ -21,12 +21,12 @@ const pressNext = document.getElementById('pressNext');
 
 const cardOrderEs = [
   'Obra artística', 'Pianista', 'Compositor', 'Discografía', 'Escritor',
-  'Publicaciones', 'Contrataciones', 'Prensa', 'Audiovisual',
+  'Publicaciones · Tienda online', 'Contrataciones', 'Prensa', 'Audiovisual',
   'Productor & DJ', 'Glowing Piano', 'Ver la Música'
 ];
 const cardOrderEn = [
   'Artistic work', 'Pianist', 'Composer', 'Discography', 'Writer',
-  'Publications', 'Booking', 'Press', 'Audiovisual',
+  'Publications · Online shop', 'Booking', 'Press', 'Audiovisual',
   'Producer & DJ', 'Glowing Piano', 'See the Music'
 ];
 const pressImageCount = 12;
