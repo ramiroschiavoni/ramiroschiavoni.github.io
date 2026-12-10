@@ -209,6 +209,8 @@
           <li><span><strong>Incondicional</strong> - Ramiro Schiavoni</span><a class="publication-piece-buy-link" href="https://ko-fi.com/s/5e58e4c24b" target="_blank" rel="noopener">Comprar</a></li>
           <li><span><strong>Indefensos</strong> - Ramiro Schiavoni</span><a class="publication-piece-buy-link" href="https://ko-fi.com/s/bd7a25b31d" target="_blank" rel="noopener">Comprar</a></li>
           <li><span><strong>No al maltrato animal</strong> - Ramiro Schiavoni</span><a class="publication-piece-buy-link" href="https://ko-fi.com/s/c716fa564e" target="_blank" rel="noopener">Comprar</a></li>
+          <li><span><strong>Passacaglia</strong> - Händel-Halvorsen</span><a class="publication-piece-buy-link" href="https://ko-fi.com/s/0678db78f2" target="_blank" rel="noopener">Comprar</a></li>
+          <li><span><strong>Paz mental</strong> - Ramiro Schiavoni</span><a class="publication-piece-buy-link" href="https://ko-fi.com/s/2776a25219" target="_blank" rel="noopener">Comprar</a></li>
           <li><span><strong>Van Gogh</strong> - Virginio Aiello</span><a class="publication-piece-buy-link" href="https://ko-fi.com/s/9fb4888977" target="_blank" rel="noopener">Comprar</a></li>
         </ul>
 

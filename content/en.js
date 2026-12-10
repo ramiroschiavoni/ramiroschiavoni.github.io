@@ -209,6 +209,8 @@
           <li><span><strong>Helpless</strong> - Ramiro Schiavoni</span><a class="publication-piece-buy-link" href="https://ko-fi.com/s/bd7a25b31d" target="_blank" rel="noopener">Buy</a></li>
           <li><span><strong>Hijo de la luna</strong> - Mecano</span><a class="publication-piece-buy-link" href="https://ko-fi.com/s/07b744136e" target="_blank" rel="noopener">Buy</a></li>
           <li><span><strong>No to animal abuse</strong> - Ramiro Schiavoni</span><a class="publication-piece-buy-link" href="https://ko-fi.com/s/c716fa564e" target="_blank" rel="noopener">Buy</a></li>
+          <li><span><strong>Passacaglia</strong> - Händel-Halvorsen</span><a class="publication-piece-buy-link" href="https://ko-fi.com/s/0678db78f2" target="_blank" rel="noopener">Buy</a></li>
+          <li><span><strong>Peace of Mind</strong> - Ramiro Schiavoni</span><a class="publication-piece-buy-link" href="https://ko-fi.com/s/2776a25219" target="_blank" rel="noopener">Buy</a></li>
           <li><span><strong>Unconditional</strong> - Ramiro Schiavoni</span><a class="publication-piece-buy-link" href="https://ko-fi.com/s/5e58e4c24b" target="_blank" rel="noopener">Buy</a></li>
           <li><span><strong>Van Gogh</strong> - Virginio Aiello</span><a class="publication-piece-buy-link" href="https://ko-fi.com/s/9fb4888977" target="_blank" rel="noopener">Buy</a></li>
         </ul>
